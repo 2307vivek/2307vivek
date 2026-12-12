@@ -23,7 +23,7 @@
 
 ## About me
 
-I'm an Android engineer based in Mirzapur, Uttar Pradesh, India, focused on building polished mobile experiences and useful open-source libraries.
+I'm an Software engineer, focused on building polished product experiences and useful open-source libraries.
 
 - Crafting modern Android applications with **Kotlin** and **Jetpack Compose**
 - Building reusable UI components and developer-friendly libraries
