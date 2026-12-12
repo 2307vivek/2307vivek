@@ -10,6 +10,9 @@
   <a href="https://github.com/2307vivek?tab=followers">
     <img src="https://img.shields.io/github/followers/2307vivek?label=Followers&style=for-the-badge&logo=github&color=1f6feb" alt="GitHub followers" />
   </a>
+  <a href="https://www.linkedin.com/in/2307vivek">
+    <img src="https://img.shields.io/badge/LinkedIn-2307vivek-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="https://medium.com/@2307vivek">
     <img src="https://img.shields.io/badge/Medium-2307vivek-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
   </a>
@@ -63,6 +66,7 @@ Open to thoughtful conversations about Android, Kotlin, Jetpack Compose, open so
 
 <p>
   <a href="https://github.com/2307vivek"><img src="https://img.shields.io/badge/GitHub-2307vivek-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/2307vivek"><img src="https://img.shields.io/badge/LinkedIn-2307vivek-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://medium.com/@2307vivek"><img src="https://img.shields.io/badge/Medium-@2307vivek-000000?style=for-the-badge&logo=medium" alt="Medium" /></a>
-  <a href="https://x.com/2307vivek"><img src="https://img.shields.io/badge/X-@2307vivek-000000?style=for-the-badge&logo=x" alt="X" /></a>
+  <a href="https://x.com/2307vivek"><img src="https://img.shields.io/badge/X-@2307vivek-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </p>
