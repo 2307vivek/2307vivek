@@ -32,13 +32,13 @@ I'm an Android engineer based in Mirzapur, Uttar Pradesh, India, focused on buil
 
 ## Featured open-source work
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [**Seeker**](https://github.com/2307vivek/Seeker) | A customizable Compose seekbar/slider library with readahead indicators and segments. | `Kotlin` `Compose` |
-| [**BubblePager**](https://github.com/2307vivek/BubblePager) | An animated onboarding screen clone for Android. | `Kotlin` `Compose` |
-| [**Adopty**](https://github.com/2307vivek/Adopty) | A Compose dog adoption app demonstrating modern Android development. | `Kotlin` `Compose` |
-| [**PagingCompose-Sample**](https://github.com/2307vivek/PagingCompose-Sample) | Infinite lists with Paging 3, MVVM, Flow, and Compose. | `Paging 3` `Flow` |
-| [**Paging-3-Sample**](https://github.com/2307vivek/Paging-3-Sample) | A Paging 3 movie sample backed by The Movie DB API. | `RecyclerView` `Paging 3` |
+| Project | GitHub stars | What it does | Stack |
+| --- | --- | --- | --- |
+| [**Seeker**](https://github.com/2307vivek/Seeker) | [![GitHub stars](https://img.shields.io/github/stars/2307vivek/Seeker?style=flat&logo=github)](https://github.com/2307vivek/Seeker) | A customizable Compose seekbar/slider library with readahead indicators and segments. | `Kotlin` `Compose` |
+| [**BubblePager**](https://github.com/2307vivek/BubblePager) | [![GitHub stars](https://img.shields.io/github/stars/2307vivek/BubblePager?style=flat&logo=github)](https://github.com/2307vivek/BubblePager) | An animated onboarding screen clone for Android. | `Kotlin` `Compose` |
+| [**Adopty**](https://github.com/2307vivek/Adopty) | [![GitHub stars](https://img.shields.io/github/stars/2307vivek/Adopty?style=flat&logo=github)](https://github.com/2307vivek/Adopty) | A Compose dog adoption app demonstrating modern Android development. | `Kotlin` `Compose` |
+| [**PagingCompose-Sample**](https://github.com/2307vivek/PagingCompose-Sample) | [![GitHub stars](https://img.shields.io/github/stars/2307vivek/PagingCompose-Sample?style=flat&logo=github)](https://github.com/2307vivek/PagingCompose-Sample) | Infinite lists with Paging 3, MVVM, Flow, and Compose. | `Paging 3` `Flow` |
+| [**Paging-3-Sample**](https://github.com/2307vivek/Paging-3-Sample) | [![GitHub stars](https://img.shields.io/github/stars/2307vivek/Paging-3-Sample?style=flat&logo=github)](https://github.com/2307vivek/Paging-3-Sample) | A Paging 3 movie sample backed by The Movie DB API. | `RecyclerView` `Paging 3` |
 
 ## Tech stack
 
